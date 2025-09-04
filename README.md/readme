@@ -1,0 +1,43 @@
+# Automated Business Strategy & Analysis Project
+
+This project demonstrates a streamlined workflow for conducting market research, leveraging AI for insights, and presenting data through automated reports and dashboards.
+
+## Core Features
+
+* **Market Research Automation:** The Python script (`scripts/analysis_script.py`) fetches and parses text content from a competitor's website.
+* **AI-Powered Insights:** It uses an AI model (simulated in this public version) to summarize the content and extract key strategic points.
+* **Automated Reporting:** Generates a clean text-based summary report in the `output` folder.
+* **Data Visualization:** Creates an interactive HTML dashboard using Plotly for data comparison.
+
+## How to Run
+
+1.  Clone this repository.
+2.  Create and activate a Python virtual environment:
+    ```bash
+    python -m venv venv
+    source venv/bin/activate 
+    ```
+3.  Install the required packages:
+    ```bash
+    pip install -r requirements.txt
+    ```
+4.  Navigate to the scripts folder and run the main script:
+    ```bash
+    cd scripts
+    python analysis_script.py
+    ```
+5.  Check the `output/` folder for the generated `competitor_report.txt` and `dashboard.html`.
+
+## Project Structure
+
+```
+├── data/
+├── output/
+│   ├── competitor_report.txt
+│   └── dashboard.html
+├── scripts/
+│   └── analysis_script.py
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
